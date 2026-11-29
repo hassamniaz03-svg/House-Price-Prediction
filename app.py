@@ -44,9 +44,7 @@ else:
 
 
     # Load Dataset
-    data = pd.read_excel(
-        r"C:\Users\MITS\Downloads\real+estate+valuation+data+set (1)\Real estate valuation data set.xlsx"
-    )
+ data = pd.read_excel("Real estate valuation data set.xlsx")
 
 
     # Dataset Information
