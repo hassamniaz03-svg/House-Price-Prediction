@@ -40,5 +40,4 @@ Dataset contains 414 records and 8 columns, including house age, distance to MRT
 
 streamlit run app.py
 
-## Note
-This is Assignment 2. At this stage, the dashboard may use simulated predictions. Machine Learning model training will be completed in the final project.
+
